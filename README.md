@@ -171,7 +171,8 @@ files, see the README files there. In the four `run_config.json` of Brep2Shape u
 
 ## Licences
 
-`baselines/uvnet/` contains modified files of UV-Net (MIT, `baselines/uvnet/LICENSE`).
+The code of this repository is licensed under the Apache License 2.0 (`LICENSE`), with two
+exceptions. `baselines/uvnet/` contains modified files of UV-Net (MIT, `baselines/uvnet/LICENSE`).
 `baselines/brep2shape/` uses BRT and may contain parts derived from it, so it is placed under
 the GPLv3 (`baselines/brep2shape/LICENSE`). The licences of the robot models are listed in
 `data/RoCAD/sources.csv`.
