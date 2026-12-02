@@ -1,0 +1,234 @@
+{
+  "checkpoint": "final",
+  "epoch": 150,
+  "epochs": 150,
+  "split_dir": "model_robot/pretrained/tmcad_split_folded",
+  "n_train": 8189,
+  "n_val": 1446,
+  "seed": 84,
+  "classes": [
+    "bearing",
+    "bolt_screw",
+    "bracket",
+    "coupling",
+    "flange",
+    "gear",
+    "nut",
+    "pulley",
+    "shaft",
+    "spring"
+  ],
+  "val": {
+    "n": 1446,
+    "accuracy": 0.8962655601659751,
+    "balanced_accuracy": 0.8559484854320235,
+    "macro_f1": 0.862421555065451,
+    "nll_per_part": 0.46152210235595703,
+    "per_class": {
+      "bearing": {
+        "precision": 0.8188405797101449,
+        "recall": 0.9338842975206612,
+        "f1": 0.8725868725868726,
+        "support": 121
+      },
+      "bolt_screw": {
+        "precision": 0.9545454545454546,
+        "recall": 0.9483870967741935,
+        "f1": 0.9514563106796117,
+        "support": 310
+      },
+      "bracket": {
+        "precision": 0.8465909090909091,
+        "recall": 0.9490445859872612,
+        "f1": 0.8948948948948949,
+        "support": 157
+      },
+      "coupling": {
+        "precision": 0.8205128205128205,
+        "recall": 0.45714285714285713,
+        "f1": 0.5871559633027523,
+        "support": 70
+      },
+      "flange": {
+        "precision": 0.8304093567251462,
+        "recall": 0.9659863945578231,
+        "f1": 0.8930817610062893,
+        "support": 147
+      },
+      "gear": {
+        "precision": 0.9064748201438849,
+        "recall": 0.875,
+        "f1": 0.8904593639575972,
+        "support": 144
+      },
+      "nut": {
+        "precision": 0.9523809523809523,
+        "recall": 0.9090909090909091,
+        "f1": 0.9302325581395349,
+        "support": 132
+      },
+      "pulley": {
+        "precision": 0.9107142857142857,
+        "recall": 0.6219512195121951,
+        "f1": 0.7391304347826086,
+        "support": 82
+      },
+      "shaft": {
+        "precision": 0.8671328671328671,
+        "recall": 0.9323308270676691,
+        "f1": 0.8985507246376812,
+        "support": 133
+      },
+      "spring": {
+        "precision": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1": 0.9666666666666667,
+        "support": 150
+      }
+    },
+    "confusion_matrix": {
+      "rows_true_cols_pred": [
+        "bearing",
+        "bolt_screw",
+        "bracket",
+        "coupling",
+        "flange",
+        "gear",
+        "nut",
+        "pulley",
+        "shaft",
+        "spring"
+      ],
+      "matrix": [
+        [
+          113,
+          0,
+          4,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          294,
+          2,
+          2,
+          0,
+          1,
+          2,
+          1,
+          5,
+          3
+        ],
+        [
+          4,
+          1,
+          149,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          4,
+          4,
+          32,
+          18,
+          3,
+          1,
+          0,
+          6,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          1,
+          142,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          126,
+          2,
+          2,
+          5,
+          1
+        ],
+        [
+          3,
+          2,
+          4,
+          1,
+          0,
+          1,
+          120,
+          0,
+          0,
+          1
+        ],
+        [
+          11,
+          1,
+          6,
+          0,
+          7,
+          5,
+          1,
+          51,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          124,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          145
+        ]
+      ]
+    }
+  },
+  "readout_min": true,
+  "label_smoothing": 0.1,
+  "max_over_epochs": {
+    "val_acc": 0.9038727524204703,
+    "val_bal_acc": 0.878325411064413,
+    "val_macro_f1": 0.8808463399462374
+  },
+  "note": "validation split (class-stratified, not grouped by family); the final checkpoint is not selected on it"
+}

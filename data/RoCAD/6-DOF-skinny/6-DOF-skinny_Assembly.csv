@@ -1,0 +1,49 @@
+part_name,label,comment
+Part0,gear,
+Part1,engine,engine1
+Part2,engine,engine1
+Part3,gear,
+Part4,link,
+Part5,engine,engine2
+Part6,engine,engine2
+Part7,gear,
+Part8,engine,engine3
+Part9,engine,engine3
+Part10,gear,
+Part11,undefined,flange with gear
+Part12,undefined,flange with gear
+Part13,link,
+Part14,link,gear
+Part15,engine,with gear
+Part16,undefined,flange with gear
+Part17,gear,
+Part18,engine,with gear
+Part19,gear,
+Part20,undefined,flange with gear
+Part21,gear,
+Part22,housing,
+Part23,link,with shaft
+Part24,bearing,"bearing1, roller"
+Part25,bearing,"bearing1, roller"
+Part26,bearing,"bearing1, roller"
+Part27,bearing,"bearing1, roller"
+Part28,bearing,"bearing1, roller"
+Part29,bearing,"bearing1, roller"
+Part30,bearing,"bearing1, roller"
+Part31,undefined,"bearing1, cage"
+Part32,undefined,"bearing1, cage"
+Part33,screw,
+Part34,screw,
+Part35,screw,
+Part36,screw,
+Part37,screw,
+Part38,screw,
+Part39,screw,
+Part40,bearing,"bearing1, inner ring"
+Part41,bearing,"bearing1, outer ring"
+Part42,undefined,"bearing1, cover"
+Part43,undefined,"bearing1, cover"
+Part44,engine,with gear
+Part45,engine,with gear
+Part46,undefined,flange with gear
+Part47,undefined,flange with gear

@@ -1,0 +1,11 @@
+part_name,label,comment
+Part0,link,
+Part1,engine,engine1
+Part2,engine,engine1
+Part3,engine,"engine1, shaft"
+Part4,link,
+Part5,link,
+Part6,engine,engine2
+Part7,engine,engine2
+Part8,engine,"engine2, shaft"
+Part9,link,

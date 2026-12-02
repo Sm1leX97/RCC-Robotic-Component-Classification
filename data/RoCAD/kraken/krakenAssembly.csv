@@ -1,0 +1,384 @@
+part_name,label,comment
+Part0,bearing,full bearing
+Part1,bearing,full bearing
+Part2,link,
+Part3,gear,
+Part4,shaft,
+Part5,undefined,gear cover
+Part6,undefined,gear cover
+Part7,gear,
+Part8,undefined,support pole
+Part9,washer,
+Part10,washer,
+Part11,engine,with shaft + gear
+Part12,screw,
+Part13,screw,
+Part14,screw,
+Part15,screw,
+Part16,screw,
+Part17,undefined,spacer on shaft
+Part18,undefined,spacer on shaft
+Part19,undefined,belt
+Part20,undefined,flange
+Part21,shaft,gear
+Part22,engine,
+Part23,housing,
+Part24,housing,flange
+Part25,bearing,"bearing1, outer ring"
+Part26,bearing,"bearing1, inner ring"
+Part27,bearing,"bearing1, roller"
+Part28,bearing,"bearing1, roller"
+Part29,bearing,"bearing1, roller"
+Part30,bearing,"bearing1, roller"
+Part31,bearing,"bearing1, roller"
+Part32,bearing,"bearing1, roller"
+Part33,bearing,"bearing1, roller"
+Part34,bearing,"bearing1, roller"
+Part35,bearing,"bearing1, roller"
+Part36,bearing,"bearing1, roller"
+Part37,bearing,"bearing1, roller"
+Part38,bearing,"bearing1, roller"
+Part39,bearing,"bearing1, roller"
+Part40,bearing,"bearing1, roller"
+Part41,bearing,"bearing1, roller"
+Part42,bearing,"bearing1, roller"
+Part43,bearing,"bearing1, roller"
+Part44,bearing,"bearing1, roller"
+Part45,bearing,"bearing1, cover"
+Part46,bearing,"bearing1, cover"
+Part47,bearing,"bearing1, roller"
+Part48,bearing,"bearing2, outer ring"
+Part49,bearing,"bearing2, inner ring"
+Part50,bearing,"bearing2, roller"
+Part51,bearing,"bearing2, roller"
+Part52,bearing,"bearing2, roller"
+Part53,bearing,"bearing2, roller"
+Part54,bearing,"bearing2, roller"
+Part55,bearing,"bearing2, roller"
+Part56,bearing,"bearing2, roller"
+Part57,bearing,"bearing2, roller"
+Part58,bearing,"bearing2, roller"
+Part59,bearing,"bearing2, roller"
+Part60,bearing,"bearing2, roller"
+Part61,bearing,"bearing2, roller"
+Part62,bearing,"bearing2, cover"
+Part63,bearing,"bearing2, cover"
+Part64,undefined,"flange, shaft"
+Part65,undefined,
+Part66,undefined,flange
+Part67,screw,
+Part68,screw,
+Part69,screw,
+Part70,screw,
+Part71,screw,
+Part72,screw,
+Part73,screw,
+Part74,screw,
+Part75,screw,
+Part76,screw,
+Part77,screw,
+Part78,screw,
+Part79,screw,
+Part80,undefined,nut block
+Part81,screw,
+Part82,screw,
+Part83,screw,
+Part84,screw,
+Part85,screw,
+Part86,housing,flange
+Part87,housing,flange
+Part88,bearing,"bearing3, outer ring"
+Part89,bearing,"bearing3, inner ring"
+Part90,bearing,"bearing3, roller"
+Part91,bearing,"bearing3, roller"
+Part92,bearing,"bearing3, roller"
+Part93,bearing,"bearing3, roller"
+Part94,bearing,"bearing3, roller"
+Part95,bearing,"bearing3, roller"
+Part96,bearing,"bearing3, roller"
+Part97,bearing,"bearing3, roller"
+Part98,bearing,"bearing3, roller"
+Part99,bearing,"bearing3, roller"
+Part100,bearing,"bearing3, roller"
+Part101,bearing,"bearing3, roller"
+Part102,bearing,"bearing3, cover"
+Part103,bearing,"bearing3, cover"
+Part104,bearing,"bearing4, outer irng"
+Part105,bearing,"bearing4, inner ring"
+Part106,bearing,"bearing4, roller"
+Part107,bearing,"bearing4, roller"
+Part108,bearing,"bearing4, roller"
+Part109,bearing,"bearing4, roller"
+Part110,bearing,"bearing4, roller"
+Part111,bearing,"bearing4, roller"
+Part112,bearing,"bearing4, roller"
+Part113,bearing,"bearing4, roller"
+Part114,bearing,"bearing4, roller"
+Part115,bearing,"bearing4, roller"
+Part116,bearing,"bearing4, roller"
+Part117,bearing,"bearing4, roller"
+Part118,bearing,"bearing4, cover"
+Part119,bearing,"bearing4, cover"
+Part120,washer,
+Part121,gear,
+Part122,screw,
+Part123,screw,
+Part124,screw,
+Part125,screw,
+Part126,screw,
+Part127,gear,
+Part128,undefined,key on shaft
+Part129,gear,
+Part130,gear,
+Part131,gear,with flange
+Part132,screw,
+Part133,screw,
+Part134,screw,
+Part135,screw,
+Part136,screw,
+Part137,screw,
+Part138,screw,
+Part139,screw,
+Part140,gear,
+Part141,housing,
+Part142,housing,
+Part143,gear,
+Part144,gear,
+Part145,gear,
+Part146,gear,
+Part147,gear,
+Part148,gear,
+Part149,gear,
+Part150,gear,
+Part151,gear,
+Part152,housing,flange
+Part153,housing,flange
+Part154,bearing,"bearing5, outer ring"
+Part155,bearing,"bearing5, inner ring"
+Part156,bearing,"bearing5, roller"
+Part157,bearing,"bearing5, roller"
+Part158,bearing,"bearing5, roller"
+Part159,bearing,"bearing5, roller"
+Part160,bearing,"bearing5, roller"
+Part161,bearing,"bearing5, roller"
+Part162,bearing,"bearing5, roller"
+Part163,bearing,"bearing5, roller"
+Part164,bearing,"bearing5, roller"
+Part165,bearing,"bearing5, roller"
+Part166,bearing,"bearing5, roller"
+Part167,bearing,"bearing5, roller"
+Part168,bearing,"bearing5, cover"
+Part169,bearing,"bearing5, cover"
+Part170,housing,flange
+Part171,housing,flange
+Part172,bearing,"bearing6, outer ring"
+Part173,bearing,"bearing6, inner ring"
+Part174,bearing,"bearing6, roller"
+Part175,bearing,"bearing6, roller"
+Part176,bearing,"bearing6, roller"
+Part177,bearing,"bearing6, roller"
+Part178,bearing,"bearing6, roller"
+Part179,bearing,"bearing6, roller"
+Part180,bearing,"bearing6, roller"
+Part181,bearing,"bearing6, roller"
+Part182,bearing,"bearing6, roller"
+Part183,bearing,"bearing6, roller"
+Part184,bearing,"bearing6, roller"
+Part185,bearing,"bearing6, roller"
+Part186,bearing,"bearing6, roller"
+Part187,bearing,"bearing6, roller"
+Part188,bearing,"bearing6, roller"
+Part189,bearing,"bearing6, roller"
+Part190,bearing,"bearing6, cover"
+Part191,bearing,"bearing6, cover"
+Part192,bearing,"bearing6, roller middle line"
+Part193,bearing,"bearing7, outer ring"
+Part194,bearing,"bearing7, inner ring"
+Part195,bearing,"bearing7, roller"
+Part196,bearing,"bearing7, roller"
+Part197,bearing,"bearing7, roller"
+Part198,bearing,"bearing7, roller"
+Part199,bearing,"bearing7, roller"
+Part200,bearing,"bearing7, roller"
+Part201,bearing,"bearing7, roller"
+Part202,bearing,"bearing7, roller"
+Part203,bearing,"bearing7, roller"
+Part204,bearing,"bearing7, roller"
+Part205,bearing,"bearing7, roller"
+Part206,bearing,"bearing7, roller"
+Part207,bearing,"bearing7, roller"
+Part208,bearing,"bearing7, roller"
+Part209,bearing,"bearing7, roller"
+Part210,bearing,"bearing7, roller"
+Part211,bearing,"bearing7, cover"
+Part212,bearing,"bearing7, cover"
+Part213,bearing,"bearing7, roller middle line"
+Part214,bearing,"bearing8, outer ring"
+Part215,bearing,"bearing8, inner ring"
+Part216,bearing,"bearing8, roller"
+Part217,bearing,"bearing8, roller"
+Part218,bearing,"bearing8, roller"
+Part219,bearing,"bearing8, roller"
+Part220,bearing,"bearing8, roller"
+Part221,bearing,"bearing8, roller"
+Part222,bearing,"bearing8, roller"
+Part223,bearing,"bearing8, roller"
+Part224,bearing,"bearing8, roller"
+Part225,bearing,"bearing8, roller"
+Part226,bearing,"bearing8, roller"
+Part227,bearing,"bearing8, roller"
+Part228,bearing,"bearing8, roller"
+Part229,bearing,"bearing8, roller"
+Part230,bearing,"bearing8, roller"
+Part231,bearing,"bearing8, roller"
+Part232,bearing,"bearing8, cover"
+Part233,bearing,"bearing8, cover"
+Part234,bearing,"bearing8, roller middle line"
+Part235,undefined,support pole
+Part236,undefined,support pole
+Part237,screw,
+Part238,screw,
+Part239,screw,
+Part240,screw,
+Part241,screw,
+Part242,screw,
+Part243,screw,
+Part244,screw,
+Part245,shaft,shaft cover
+Part246,gear,
+Part247,housing,flange
+Part248,shaft,
+Part249,housing,
+Part250,shaft,
+Part251,gear,
+Part252,housing,
+Part253,housing,
+Part254,housing,
+Part255,shaft,
+Part256,gear,"gear1, flange"
+Part257,gear,gear1
+Part258,gear,"gear1, flange"
+Part259,undefined,flange
+Part260,undefined,flange
+Part261,nut,
+Part262,nut,
+Part263,nut,
+Part264,nut,
+Part265,nut,
+Part266,nut,
+Part267,nut,
+Part268,nut,
+Part269,nut,
+Part270,nut,
+Part271,nut,
+Part272,nut,
+Part273,undefined,flange
+Part274,washer,
+Part275,washer,
+Part276,screw,
+Part277,screw,
+Part278,screw,
+Part279,screw,
+Part280,screw,
+Part281,screw,
+Part282,screw,
+Part283,screw,
+Part284,screw,
+Part285,screw,
+Part286,screw,
+Part287,screw,
+Part288,screw,
+Part289,screw,
+Part290,screw,
+Part291,screw,
+Part292,washer,
+Part293,undefined,belt
+Part294,link,
+Part295,undefined,flange
+Part296,undefined,flange
+Part297,bearing,full bearing
+Part298,bearing,full bearing
+Part299,link,
+Part300,engine,shaft
+Part301,gear,
+Part302,undefined,gear cover
+Part303,undefined,gear cover
+Part304,gear,
+Part305,undefined,spacer on shaft
+Part306,undefined,spacer on shaft
+Part307,link,
+Part308,shaft,
+Part309,screw,
+Part310,screw,
+Part311,screw,
+Part312,screw,
+Part313,nut,
+Part314,nut,
+Part315,nut,
+Part316,nut,
+Part317,washer,
+Part318,washer,
+Part319,screw,
+Part320,screw,
+Part321,screw,
+Part322,screw,
+Part323,screw,
+Part324,screw,
+Part325,screw,
+Part326,screw,
+Part327,nut,
+Part328,nut,
+Part329,nut,
+Part330,nut,
+Part331,undefined,belt
+Part332,undefined,flange
+Part333,undefined,spacer on shaft
+Part334,undefined,flange
+Part335,link,
+Part336,undefined,flange
+Part337,undefined,spacer on shaft
+Part338,link,
+Part339,undefined,flange
+Part340,washer,
+Part341,washer,
+Part342,gear,
+Part343,gear,
+Part344,shaft,
+Part345,shaft,
+Part346,engine,shaft
+Part347,engine,shaft
+Part348,gear,
+Part349,gear,
+Part350,gear,
+Part351,gear,
+Part352,housing,
+Part353,undefined,flange
+Part354,undefined,flange
+Part355,undefined,flange
+Part356,gear,
+Part357,screw,
+Part358,screw,
+Part359,screw,
+Part360,screw,
+Part361,screw,
+Part362,screw,
+Part363,screw,
+Part364,screw,
+Part365,nut,
+Part366,nut,
+Part367,nut,
+Part368,nut,
+Part369,nut,
+Part370,nut,
+Part371,nut,
+Part372,nut,
+Part373,screw,
+Part374,screw,
+Part375,screw,
+Part376,screw,
+Part377,screw,
+Part378,screw,
+Part379,screw,
+Part380,screw,
+Part381,undefined,belt
+Part382,undefined,belt

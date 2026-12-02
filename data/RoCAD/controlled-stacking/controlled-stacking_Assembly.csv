@@ -1,0 +1,57 @@
+part_name,label,comment
+Part0,bearing,full bearing
+Part1,housing,
+Part2,link,
+Part3,link,
+Part4,link,shaft
+Part5,bearing,full bearing
+Part6,link,
+Part7,link,with gear
+Part8,engine,"with flange, link"
+Part9,housing,spacer between link
+Part10,housing,
+Part11,bearing,full bearing
+Part12,gear,
+Part13,bearing,full bearing
+Part14,bearing,full bearing
+Part15,shaft,parallel
+Part16,bearing,full bearing
+Part17,undefined,blind flange
+Part18,undefined,flange
+Part19,shaft,parallel
+Part20,shaft,parallel
+Part21,shaft,parallel
+Part22,link,
+Part23,link,
+Part24,undefined,flange
+Part25,bearing,full bearing
+Part26,link,
+Part27,undefined,flange
+Part28,bearing,full bearing
+Part29,undefined,flange
+Part30,engine,with shaft
+Part31,undefined,flange
+Part32,bearing,full bearing
+Part33,bearing,full bearing
+Part34,engine,with shaft
+Part35,bearing,full bearing
+Part36,bearing,full bearing
+Part37,undefined,flange
+Part38,shaft,parallel
+Part39,bearing,full bearing
+Part40,link,
+Part41,bearing,full bearing
+Part42,shaft,parallel
+Part43,shaft,parallel
+Part44,undefined,flange
+Part45,undefined,flange
+Part46,undefined,flange
+Part47,shaft,parallel
+Part48,undefined,flange
+Part49,housing,
+Part50,bearing,full bearing
+Part51,housing,
+Part52,gear,
+Part53,gear,
+Part54,bearing,full bearing
+Part55,engine,with shaft

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.snakemake/
+/output/
+data/RoCAD/*/processed/
+data/RoCAD/**/*.step
+data/RoCAD/**/*.stp
+data/RoCAD/**/*.STEP
+data/RoCAD/**/*.STP
+/TMCAD/
+/pretrained/tmcad_shards*/
+/pretrained/*graphs*.pt

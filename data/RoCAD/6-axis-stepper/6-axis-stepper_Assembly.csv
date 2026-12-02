@@ -1,0 +1,61 @@
+part_name,label,comment
+Part0,gear,
+Part1,engine,with shaft
+Part2,gear,no tooth
+Part3,housing,
+Part4,gear,
+Part5,engine,with shaft
+Part6,gear,
+Part7,housing,
+Part8,undefined,flange
+Part9,bearing,full bearing
+Part10,bearing,full bearing
+Part11,undefined,spacer on shaft
+Part12,link,
+Part13,link,no force
+Part14,engine,with shaft
+Part15,housing,
+Part16,undefined,spacer on shaft
+Part17,shaft,
+Part18,undefined,support link
+Part19,link,
+Part20,housing,support link
+Part21,link,
+Part22,housing,
+Part23,housing,
+Part24,housing,
+Part25,bearing,full bearing
+Part26,bearing,full bearing
+Part27,shaft,flange
+Part28,housing,shaft sleeve
+Part29,washer,
+Part30,washer,
+Part31,undefined,flange
+Part32,gear,
+Part33,undefined,blind flange
+Part34,link,
+Part35,gear,fusili
+Part36,shaft,gear
+Part37,engine,with shaft
+Part38,bearing,
+Part39,bearing,
+Part40,undefined,"spacer, flange"
+Part41,undefined,"spacer, flange"
+Part42,undefined,flange
+Part43,shaft,
+Part44,shaft,
+Part45,undefined,spacer on shaft
+Part46,housing,
+Part47,housing,
+Part48,link,
+Part49,link,
+Part50,link,
+Part51,housing,
+Part52,link,
+Part53,link,
+Part54,bearing,
+Part55,engine,with shaft
+Part56,gear,fusili
+Part57,housing,
+Part58,housing,
+Part59,engine,with shaft

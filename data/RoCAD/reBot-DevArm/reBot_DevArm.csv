@@ -1,0 +1,366 @@
+part_name,label,comment
+Part0,link,
+Part1,link,
+Part2,link,
+Part3,link,
+Part4,link,
+Part5,link,
+Part6,link,
+Part7,link,
+Part8,link,
+Part9,link,
+Part10,link,base
+Part11,undefined,housing
+Part12,undefined,inner bone
+Part13,undefined,inner bone
+Part14,undefined,bone holding link together
+Part15,undefined,bone holding link together
+Part16,housing,
+Part17,housing,
+Part18,housing,
+Part19,housing,
+Part20,housing,
+Part21,housing,
+Part22,housing,
+Part23,housing,
+Part24,undefined,washer holding screw and gear from base
+Part25,undefined,holding screw
+Part26,undefined,holding screw
+Part27,undefined,holding screw
+Part28,undefined,holding screw
+Part29,undefined,holding screws
+Part30,undefined,holding screw and outer ring
+Part31,undefined,holding screws
+Part32,housing,
+Part33,undefined,holding screws
+Part34,undefined,holding screws
+Part35,undefined,holding screws
+Part36,undefined,holding screws
+Part37,undefined,holding screws and outer ring
+Part38,undefined,holding screws and outer ring
+Part39,undefined,holding screws
+Part40,engine,
+Part41,engine,
+Part42,gear,
+Part43,engine,
+Part44,engine,
+Part45,engine,
+Part46,engine,
+Part47,engine,
+Part48,screw,
+Part49,screw,
+Part50,screw,stud
+Part51,screw,stud or bone
+Part52,screw,
+Part53,screw,
+Part54,screw,
+Part55,screw,
+Part56,screw,
+Part57,screw,
+Part58,screw,
+Part59,screw,
+Part60,screw,
+Part61,screw,
+Part62,screw,
+Part63,screw,
+Part64,screw,
+Part65,screw,
+Part66,screw,
+Part67,screw,stud
+Part68,screw,stud
+Part69,screw,stud
+Part70,screw,stud
+Part71,screw,stud
+Part72,screw,stud
+Part73,screw,
+Part74,screw,
+Part75,screw,
+Part76,screw,
+Part77,screw,
+Part78,screw,
+Part79,screw,
+Part80,screw,
+Part81,screw,
+Part82,screw,
+Part83,screw,
+Part84,screw,
+Part85,screw,
+Part86,screw,
+Part87,screw,
+Part88,screw,
+Part89,screw,
+Part90,screw,
+Part91,screw,
+Part92,screw,
+Part93,screw,
+Part94,screw,
+Part95,screw,
+Part96,screw,
+Part97,screw,
+Part98,screw,
+Part99,screw,
+Part100,screw,
+Part101,screw,
+Part102,screw,
+Part103,screw,
+Part104,screw,
+Part105,screw,
+Part106,screw,
+Part107,screw,
+Part108,screw,
+Part109,screw,
+Part110,screw,
+Part111,screw,
+Part112,screw,
+Part113,screw,
+Part114,screw,
+Part115,screw,
+Part116,screw,
+Part117,screw,
+Part118,screw,
+Part119,screw,
+Part120,screw,
+Part121,screw,
+Part122,screw,
+Part123,screw,
+Part124,screw,stud
+Part125,screw,stud
+Part126,screw,stud
+Part127,screw,
+Part128,screw,
+Part129,screw,
+Part130,screw,
+Part131,screw,
+Part132,screw,
+Part133,screw,
+Part134,screw,
+Part135,screw,
+Part136,screw,
+Part137,screw,
+Part138,screw,
+Part139,screw,
+Part140,screw,
+Part141,screw,
+Part142,screw,
+Part143,screw,
+Part144,screw,
+Part145,screw,
+Part146,screw,
+Part147,screw,
+Part148,screw,
+Part149,screw,
+Part150,screw,
+Part151,screw,
+Part152,screw,
+Part153,screw,
+Part154,screw,
+Part155,screw,
+Part156,screw,
+Part157,screw,
+Part158,screw,
+Part159,screw,
+Part160,screw,
+Part161,screw,
+Part162,screw,
+Part163,screw,
+Part164,screw,
+Part165,screw,
+Part166,screw,
+Part167,screw,
+Part168,screw,
+Part169,screw,
+Part170,screw,
+Part171,screw,
+Part172,screw,
+Part173,screw,
+Part174,screw,
+Part175,screw,
+Part176,screw,
+Part177,screw,
+Part178,screw,
+Part179,screw,
+Part180,screw,
+Part181,screw,stud
+Part182,screw,stud
+Part183,screw,stud
+Part184,screw,stud
+Part185,screw,stud
+Part186,screw,stud
+Part187,screw,
+Part188,screw,
+Part189,screw,
+Part190,screw,
+Part191,screw,
+Part192,screw,
+Part193,screw,
+Part194,screw,
+Part195,screw,
+Part196,screw,
+Part197,screw,
+Part198,screw,
+Part199,screw,
+Part200,screw,
+Part201,screw,
+Part202,screw,
+Part203,screw,
+Part204,screw,
+Part205,screw,
+Part206,screw,
+Part207,screw,
+Part208,screw,
+Part209,screw,
+Part210,screw,
+Part211,screw,
+Part212,screw,
+Part213,screw,
+Part214,screw,
+Part215,screw,
+Part216,screw,
+Part217,screw,
+Part218,screw,
+Part219,screw,
+Part220,screw,
+Part221,screw,
+Part222,screw,
+Part223,screw,
+Part224,screw,
+Part225,screw,
+Part226,screw,
+Part227,screw,
+Part228,screw,
+Part229,screw,
+Part230,screw,
+Part231,screw,
+Part232,screw,
+Part233,screw,
+Part234,screw,
+Part235,screw,
+Part236,screw,
+Part237,screw,
+Part238,screw,
+Part239,screw,stud
+Part240,screw,stud
+Part241,screw,stud
+Part242,screw,
+Part243,screw,
+Part244,screw,
+Part245,screw,
+Part246,screw,
+Part247,screw,
+Part248,screw,
+Part249,screw,stud
+Part250,screw,stud
+Part251,screw,stud
+Part252,screw,
+Part253,screw,
+Part254,screw,
+Part255,screw,
+Part256,screw,
+Part257,screw,
+Part258,bearing,roller1
+Part259,bearing,roller1
+Part260,bearing,roller1
+Part261,bearing,roller1
+Part262,bearing,roller1
+Part263,bearing,roller1
+Part264,bearing,roller1
+Part265,bearing,roller1
+Part266,bearing,roller1
+Part267,bearing,roller1
+Part268,bearing,roller1
+Part269,bearing,roller1
+Part270,bearing,roller1
+Part271,bearing,roller1
+Part272,bearing,roller1
+Part273,bearing,roller1
+Part274,bearing,roller1
+Part275,bearing,roller1
+Part276,bearing,roller1
+Part277,bearing,roller1
+Part278,bearing,roller1
+Part279,bearing,roller1
+Part280,bearing,roller1
+Part281,bearing,roller1
+Part282,bearing,inner ring1
+Part283,bearing,roller1
+Part284,bearing,outer ring1
+Part285,bearing,roller1
+Part286,bearing,inner ring2
+Part287,bearing,outer ring2
+Part288,bearing,roller2
+Part289,bearing,outer ring2
+Part290,bearing,roller2
+Part291,bearing,roller2
+Part292,bearing,roller2
+Part293,bearing,roller2
+Part294,bearing,roller2
+Part295,bearing,roller2
+Part296,bearing,roller2
+Part297,bearing,roller2
+Part298,bearing,roller2
+Part299,bearing,roller2
+Part300,bearing,roller2
+Part301,bearing,roller2
+Part302,bearing,roller2
+Part303,bearing,inner ring thrust bearing3
+Part304,bearing,outer ring thrust bearing3
+Part305,bearing,roller thrust bearing3
+Part306,bearing,roller thrust bearing3
+Part307,bearing,roller thrust bearing3
+Part308,bearing,roller thrust bearing3
+Part309,bearing,roller thrust bearing3
+Part310,bearing,roller thrust bearing3
+Part311,bearing,roller thrust bearing3
+Part312,bearing,roller thrust bearing3
+Part313,bearing,roller thrust bearing3
+Part314,bearing,roller thrust bearing3
+Part315,bearing,roller thrust bearing3
+Part316,bearing,roller thrust bearing3
+Part317,bearing,roller thrust bearing3
+Part318,bearing,roller thrust bearing3
+Part319,bearing,roller thrust bearing3
+Part320,bearing,roller thrust bearing3
+Part321,bearing,roller thrust bearing3
+Part322,bearing,roller thrust bearing3
+Part323,bearing,roller thrust bearing3
+Part324,bearing,roller thrust bearing3
+Part325,bearing,roller thrust bearing3
+Part326,bearing,roller thrust bearing3
+Part327,bearing,roller thrust bearing3
+Part328,bearing,roller thrust bearing3
+Part329,undefined,housing silicon pad
+Part330,bearing,inner ring4
+Part331,bearing,outer ring4
+Part332,bearing,roller4
+Part333,bearing,outer ring4
+Part334,bearing,roller4
+Part335,bearing,roller4
+Part336,bearing,roller4
+Part337,bearing,roller4
+Part338,bearing,roller4
+Part339,bearing,roller4
+Part340,bearing,roller4
+Part341,bearing,roller4
+Part342,bearing,roller4
+Part343,bearing,roller4
+Part344,bearing,roller4
+Part345,bearing,roller4
+Part346,bearing,roller4
+Part347,bearing,inner ring5
+Part348,bearing,outer ring5
+Part349,bearing,roller5
+Part350,bearing,outer ring5
+Part351,bearing,roller5
+Part352,bearing,roller5
+Part353,bearing,roller5
+Part354,bearing,roller5
+Part355,bearing,roller5
+Part356,bearing,roller5
+Part357,bearing,roller5
+Part358,bearing,roller5
+Part359,bearing,roller5
+Part360,bearing,roller5
+Part361,bearing,roller5
+Part362,bearing,roller5
+Part363,bearing,roller5
+Part364,undefined,housing silicon pad

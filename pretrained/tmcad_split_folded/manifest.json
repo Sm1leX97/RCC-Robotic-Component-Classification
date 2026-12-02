@@ -1,0 +1,38 @@
+{
+  "description": "TMCAD pretraining split with the test split FOLDED INTO train (train = original train + test; val unchanged for checkpoint selection; test empty). Use train.txt+val.txt for pretraining; val selects best.ckpt (min val_loss) / best_acc.ckpt.",
+  "derived_from": "tmcad_graphs/{train,val,test}.txt (stratified-by-class 70/15/15, seed 42, minus the 68 parts that failed in the parallel experiment)",
+  "counts": {
+    "train": 8189,
+    "val": 1446,
+    "test": 0,
+    "total": 9635
+  },
+  "train_per_class": {
+    "bearing": 698,
+    "bolt_screw": 1743,
+    "bracket": 890,
+    "coupling": 399,
+    "flange": 832,
+    "gear": 813,
+    "nut": 748,
+    "pulley": 462,
+    "shaft": 755,
+    "spring": 849
+  },
+  "val_per_class": {
+    "bearing": 121,
+    "bolt_screw": 310,
+    "bracket": 157,
+    "coupling": 70,
+    "flange": 147,
+    "gear": 144,
+    "nut": 132,
+    "pulley": 82,
+    "shaft": 133,
+    "spring": 150
+  },
+  "sha256": {
+    "train.txt": "d7e0d081ebe679ed29be259aadf7db3022ffebe6cba5c3fa4237048f5d7442c5",
+    "val.txt": "6076ce4bf0e49da4785e83989a5bcd5d3f08c8cc24275c4eaa54bcaddf7e006f"
+  }
+}

@@ -1,0 +1,30 @@
+part_name,label,comment
+Part0,link,
+Part1,engine,engien1
+Part2,engine,engine1
+Part3,engine,engine1
+Part4,engine,"engine1, motor"
+Part5,shaft,gear + shaft + gear
+Part6,gear,flange
+Part7,undefined,flange
+Part8,link,
+Part9,screw,
+Part10,screw,
+Part11,screw,
+Part12,screw,
+Part13,nut,
+Part14,nut,
+Part15,nut,
+Part16,nut,
+Part17,screw,
+Part18,screw,
+Part19,screw,
+Part20,screw,
+Part21,link,
+Part22,engine,engine2
+Part23,engine,engien2
+Part24,engine,"engine2, motor"
+Part25,shaft,gear + shaft + gear
+Part26,gear,flange
+Part27,undefined,flange
+Part28,link,

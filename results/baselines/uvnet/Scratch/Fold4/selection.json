@@ -1,0 +1,8 @@
+{
+  "criterion": "fixed_epoch (no inner-val / early stopping)",
+  "evaluated_epochs": [
+    40,
+    150
+  ],
+  "checkpoint": null
+}

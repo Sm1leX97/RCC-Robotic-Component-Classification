@@ -1,0 +1,286 @@
+part_name,label,comment
+Part0,link,
+Part1,engine,
+Part2,engine,
+Part3,engine,
+Part4,undefined,
+Part5,undefined,housing holder
+Part6,screw,
+Part7,undefined,housing holder
+Part8,undefined,housing holder
+Part9,bearing,
+Part10,undefined,spacer
+Part11,link,
+Part12,screw,stud
+Part13,screw,stud
+Part14,screw,stud
+Part15,screw,stud
+Part16,screw,stud
+Part17,screw,stud
+Part18,screw,stud
+Part19,screw,stud
+Part20,screw,stud
+Part21,screw,stud
+Part22,undefined,spacing
+Part23,gear,
+Part24,screw,
+Part25,screw,
+Part26,screw,
+Part27,screw,
+Part28,screw,
+Part29,screw,
+Part30,screw,
+Part31,screw,
+Part32,bearing,
+Part33,bearing,
+Part34,undefined,spacing
+Part35,screw,
+Part36,screw,
+Part37,screw,
+Part38,screw,
+Part39,screw,
+Part40,screw,
+Part41,screw,
+Part42,screw,
+Part43,link,
+Part44,screw,stud
+Part45,screw,stud
+Part46,link,
+Part47,screw,
+Part48,screw,
+Part49,screw,stud
+Part50,screw,stud
+Part51,screw,stud
+Part52,screw,stud
+Part53,housing,
+Part54,screw,
+Part55,screw,
+Part56,screw,
+Part57,screw,
+Part58,bearing,
+Part59,bearing,
+Part60,undefined,link holding screw
+Part61,screw,
+Part62,screw,
+Part63,screw,
+Part64,screw,
+Part65,screw,stud
+Part66,screw,stud
+Part67,screw,stud
+Part68,screw,stud
+Part69,undefined,screw holder
+Part70,screw,
+Part71,screw,
+Part72,screw,
+Part73,screw,
+Part74,screw,
+Part75,screw,
+Part76,screw,
+Part77,screw,
+Part78,screw,
+Part79,screw,
+Part80,undefined,screw holder
+Part81,bearing,
+Part82,screw,
+Part83,screw,
+Part84,screw,
+Part85,screw,
+Part86,link,
+Part87,washer,
+Part88,washer,
+Part89,washer,
+Part90,washer,
+Part91,screw,
+Part92,screw,
+Part93,screw,
+Part94,screw,
+Part95,screw,stud
+Part96,screw,stud
+Part97,screw,stud
+Part98,screw,stud
+Part99,screw,stud
+Part100,screw,stud
+Part101,screw,stud
+Part102,screw,stud
+Part103,link,
+Part104,link,
+Part105,bearing,
+Part106,bearing,
+Part107,undefined,joint to hold screw
+Part108,undefined,joint to hold screws
+Part109,washer,
+Part110,washer,
+Part111,washer,
+Part112,screw,
+Part113,screw,
+Part114,screw,stud
+Part115,screw,stud
+Part116,screw,stud
+Part117,screw,stud
+Part118,screw,stud
+Part119,screw,stud
+Part120,screw,stud
+Part121,screw,stud
+Part122,screw,
+Part123,screw,
+Part124,screw,
+Part125,screw,
+Part126,screw,stud
+Part127,screw,stud
+Part128,screw,stud
+Part129,screw,stud
+Part130,screw,stud
+Part131,screw,stud
+Part132,screw,
+Part133,screw,
+Part134,screw,
+Part135,screw,
+Part136,screw,
+Part137,screw,
+Part138,screw,
+Part139,screw,
+Part140,screw,
+Part141,screw,
+Part142,screw,
+Part143,screw,
+Part144,screw,
+Part145,screw,
+Part146,screw,
+Part147,screw,
+Part148,screw,
+Part149,screw,
+Part150,link,
+Part151,screw,
+Part152,screw,
+Part153,screw,
+Part154,screw,
+Part155,screw,
+Part156,screw,
+Part157,screw,stud
+Part158,screw,stud
+Part159,screw,stud
+Part160,screw,stud
+Part161,bearing,
+Part162,screw,
+Part163,screw,
+Part164,screw,
+Part165,screw,
+Part166,undefined,joint holding screws
+Part167,screw,
+Part168,screw,
+Part169,screw,
+Part170,screw,
+Part171,screw,stud
+Part172,screw,stud
+Part173,screw,stud
+Part174,screw,stud
+Part175,undefined,chunk holding screws
+Part176,undefined,joint holding screws
+Part177,bearing,
+Part178,washer,
+Part179,screw,
+Part180,screw,
+Part181,screw,
+Part182,screw,
+Part183,screw,stud
+Part184,screw,stud
+Part185,screw,stud
+Part186,screw,stud
+Part187,screw,
+Part188,screw,
+Part189,screw,
+Part190,screw,
+Part191,screw,
+Part192,screw,
+Part193,screw,
+Part194,screw,
+Part195,screw,
+Part196,screw,
+Part197,screw,
+Part198,screw,
+Part199,screw,stud
+Part200,screw,stud
+Part201,screw,stud
+Part202,screw,stud
+Part203,screw,stud
+Part204,screw,stud
+Part205,screw,stud
+Part206,screw,stud
+Part207,screw,stud
+Part208,screw,stud
+Part209,screw,stud
+Part210,screw,stud
+Part211,screw,stud
+Part212,washer,
+Part213,screw,
+Part214,screw,
+Part215,screw,
+Part216,screw,
+Part217,screw,
+Part218,screw,
+Part219,screw,
+Part220,screw,
+Part221,link,base
+Part222,screw,
+Part223,screw,
+Part224,screw,
+Part225,screw,
+Part226,screw,
+Part227,washer,
+Part228,washer,
+Part229,washer,
+Part230,washer,
+Part231,screw,
+Part232,screw,
+Part233,screw,
+Part234,screw,
+Part235,screw,stud
+Part236,screw,stud
+Part237,screw,stud
+Part238,screw,stud
+Part239,undefined,just a stick maybe shaft
+Part240,undefined,holding stick
+Part241,undefined,holding stick inner ring
+Part242,undefined,holding stick inner ring
+Part243,undefined,holding screw
+Part244,undefined,holding screws
+Part245,undefined,holding screws
+Part246,undefined,holding screws
+Part247,undefined,holding screws
+Part248,undefined,holding engine
+Part249,screw,
+Part250,undefined,holding engine
+Part251,undefined,holding screws
+Part252,link,
+Part253,screw,stud
+Part254,screw,stud
+Part255,screw,
+Part256,screw,
+Part257,screw,
+Part258,screw,
+Part259,link,
+Part260,screw,
+Part261,screw,
+Part262,link,
+Part263,link,counter wight
+Part264,washer,
+Part265,undefined,holding parts together
+Part266,undefined,holding parts together
+Part267,link,
+Part268,undefined,holding parts together
+Part269,undefined,delete it
+Part270,undefined,delete it
+Part271,undefined,delete it
+Part272,engine,
+Part273,engine,
+Part274,engine,
+Part275,undefined,holding screws
+Part276,undefined,holding engine
+Part277,screw,
+Part278,undefined,holding engine
+Part279,undefined,holding engine
+Part280,undefined,holding parts together
+Part281,bearing,bearing
+Part282,gear,
+Part283,undefined,holding screws
+Part284,bearing,bearing

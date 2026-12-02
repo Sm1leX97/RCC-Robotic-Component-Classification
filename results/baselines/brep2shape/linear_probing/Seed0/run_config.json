@@ -1,0 +1,440 @@
+{
+  "method": "Brep2Shape (Sun et al., ICML 2026), fine-tuned from the published checkpoint",
+  "mode": "linear_probe",
+  "seed": 0,
+  "arguments": {
+    "mode": "linear_probe",
+    "seed": 0,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data": "/kaggle/working/brep2shape/data/robot",
+    "shards": "/kaggle/input/datasets/<user>/brep2shape-robot-data/brep2shape-robot-data",
+    "out": "/kaggle/working/runs",
+    "device": "cuda",
+    "epochs": 100,
+    "batch_size": 32,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "max_grad_norm": 1.0,
+    "dropout": 0.1,
+    "attention_dropout": 0.1,
+    "head_dropout": 0.1,
+    "edge_budget": 4000.0,
+    "token_budget": 150000,
+    "max_edges": 4000,
+    "grad_checkpoint": false,
+    "layer_checkpointing": false,
+    "length_bucketing": true,
+    "amp": false
+  },
+  "model_arguments": {
+    "curve_emb_dim": 64,
+    "surface_emb_dim": 64,
+    "graph_emb_dim": 128,
+    "curve_hidden_dim": 128,
+    "surface_hidden_dim": 128,
+    "graph_hidden_dim": 128,
+    "edge_num_layers": 3,
+    "surface_num_layers": 3,
+    "graph_num_layers": 6,
+    "curve_num_heads": 4,
+    "surface_num_heads": 4,
+    "graph_num_heads": 4,
+    "dim_feedforward": 128,
+    "act": "gelu",
+    "add_positional_encoding": true,
+    "use_node_bias": true,
+    "use_edge_bias": true,
+    "add_edge_to_graph": false,
+    "use_class_token": true,
+    "use_layer_norm": true,
+    "norm_first": true,
+    "num_classes": 10,
+    "dropout": 0.1,
+    "attention_dropout": 0.1,
+    "head_dropout": 0.1,
+    "use_checkpoint": false
+  },
+  "parameters": {
+    "total": 2274914,
+    "trainable": 200714
+  },
+  "pretrained_checkpoint": {
+    "source": "https://drive.google.com/drive/folders/1ACt3WZESkKM-UnAyFbN9PoOciDaUXuq4 (link from the Brep2Shape README, commit ffb578a)",
+    "file_name": "last.ckpt",
+    "sha256": "b253411f6a28d733ad8ea116ea57595c24373e07bdffc677824114068e98a1b8",
+    "size_bytes": 34213444,
+    "epoch": 99,
+    "global_step": 39000,
+    "pytorch_lightning_version": "2.5.5",
+    "state_dict_entries_per_module_incl_buffers": {
+      "curve_layer": 1420480,
+      "surface_layer": 1430208,
+      "graph_layer": 1279768,
+      "edge_uv_predictor": 25993,
+      "face_uv_predictor": 36507
+    },
+    "pretrain_args": {
+      "accelerator": "ddp",
+      "act": "gelu",
+      "add_edge_to_graph": false,
+      "add_positional_encoding": true,
+      "batch_size": 32,
+      "betas": [
+        0.9,
+        0.95
+      ],
+      "checkpoint": null,
+      "curve_emb_dim": 64,
+      "curve_hidden_dim": 128,
+      "curve_num_heads": 4,
+      "dataset_dir": "/dataHW/data/CAD/pretrain_6/50k",
+      "desc": "uv_prediction_v8_all_6_50k_dropout_0.0_epochs_100_topo6_geo3_seed3_sample3",
+      "dim_feedforward": 128,
+      "dropout": 0.0,
+      "edge_num_layers": 3,
+      "experiment_name": "brep2shape",
+      "gamma": 0.1,
+      "gpus": "-1",
+      "graph_emb_dim": 128,
+      "graph_hidden_dim": 128,
+      "graph_num_heads": 4,
+      "graph_num_layers": 6,
+      "lazy_load": false,
+      "learning_rate": 0.0008,
+      "max_epochs": 100,
+      "max_grad_norm": 1.0,
+      "min_lr": 0.0,
+      "mlp_dropout": 0.1,
+      "mlp_hidden_dim": 128,
+      "norm_first": true,
+      "num_workers": 8,
+      "num_workers_loading": 8,
+      "optimizer": "adamw",
+      "param_save_path": "/home/<user>/code/brep2shape/results/brep2shape/0721/132116_uv_prediction_v8_all_6_50k_dropout_0.0_epochs_100_topo6_geo3_seed3_sample3/parameters.txt",
+      "precision": "medium",
+      "resume_from_checkpoint": null,
+      "scheduler": "cosine",
+      "seed": 3,
+      "surface_emb_dim": 64,
+      "surface_hidden_dim": 128,
+      "surface_num_heads": 4,
+      "surface_num_layers": 3,
+      "traintest": "train",
+      "u_samples": 3,
+      "use_checkpoint": false,
+      "use_class_token": true,
+      "use_edge_bias": true,
+      "use_layer_norm": true,
+      "use_node_bias": true,
+      "v_samples": 3,
+      "warmup_epochs": 10,
+      "weight_decay": 0.01
+    }
+  },
+  "loss": "cross entropy, unweighted",
+  "optimizer": "AdamW, cosine annealing per epoch to 0",
+  "model_selection": "none: fixed epoch budget, model of the last epoch",
+  "evaluation_unit": "merged part (bearing sub-solids processed as one compound)",
+  "units_total": 2693,
+  "units_fed_to_model": 2693,
+  "units_not_fed": [],
+  "units_face_subsampled": [
+    {
+      "assembly": "6-DOF-skinny",
+      "part_idx": 15,
+      "label": "engine",
+      "n_edges": 6194,
+      "n_faces": 1192
+    },
+    {
+      "assembly": "6-DOF-skinny",
+      "part_idx": 18,
+      "label": "engine",
+      "n_edges": 6194,
+      "n_faces": 1192
+    },
+    {
+      "assembly": "6-DOF-skinny",
+      "part_idx": 36,
+      "label": "engine",
+      "n_edges": 6194,
+      "n_faces": 1192
+    },
+    {
+      "assembly": "6-DOF-skinny",
+      "part_idx": 37,
+      "label": "engine",
+      "n_edges": 6194,
+      "n_faces": 1192
+    },
+    {
+      "assembly": "Arm_V2",
+      "part_idx": 1,
+      "label": "link",
+      "n_edges": 5054,
+      "n_faces": 882
+    },
+    {
+      "assembly": "Arm_V2",
+      "part_idx": 2,
+      "label": "gear",
+      "n_edges": 4454,
+      "n_faces": 781
+    },
+    {
+      "assembly": "Arm_V2.5",
+      "part_idx": 1,
+      "label": "link",
+      "n_edges": 5376,
+      "n_faces": 954
+    },
+    {
+      "assembly": "Arm_V2.5",
+      "part_idx": 2,
+      "label": "gear",
+      "n_edges": 4764,
+      "n_faces": 849
+    },
+    {
+      "assembly": "BetaBots-Robot-Arm-Project",
+      "part_idx": 0,
+      "label": "undefined",
+      "n_edges": 4874,
+      "n_faces": 814
+    },
+    {
+      "assembly": "BetaBots-Robot-Arm-Project",
+      "part_idx": 148,
+      "label": "undefined",
+      "n_edges": 4986,
+      "n_faces": 833
+    },
+    {
+      "assembly": "BetaBots-Robot-Arm-Project",
+      "part_idx": 151,
+      "label": "link",
+      "n_edges": 4834,
+      "n_faces": 842
+    },
+    {
+      "assembly": "BetaBots-Robot-Arm-Project",
+      "part_idx": 338,
+      "label": "link",
+      "n_edges": 4084,
+      "n_faces": 689
+    },
+    {
+      "assembly": "BetaBots-Robot-Arm-Project",
+      "part_idx": 476,
+      "label": "engine",
+      "n_edges": 4068,
+      "n_faces": 778
+    },
+    {
+      "assembly": "BetaBots-Robot-Arm-Project",
+      "part_idx": 521,
+      "label": "undefined",
+      "n_edges": 6120,
+      "n_faces": 1022
+    },
+    {
+      "assembly": "BetaBots-Robot-Arm-Project",
+      "part_idx": 526,
+      "label": "gear",
+      "n_edges": 6068,
+      "n_faces": 1022
+    },
+    {
+      "assembly": "ERA-Robotic",
+      "part_idx": 13,
+      "label": "link",
+      "n_edges": 13942,
+      "n_faces": 2370
+    },
+    {
+      "assembly": "ERA-Robotic",
+      "part_idx": 27,
+      "label": "link",
+      "n_edges": 17808,
+      "n_faces": 3007
+    },
+    {
+      "assembly": "ERA-Robotic",
+      "part_idx": 31,
+      "label": "link",
+      "n_edges": 9068,
+      "n_faces": 1553
+    },
+    {
+      "assembly": "Self-driving_car",
+      "part_idx": 2,
+      "label": "gear",
+      "n_edges": 4062,
+      "n_faces": 680
+    },
+    {
+      "assembly": "Self-driving_car",
+      "part_idx": 21,
+      "label": "gear",
+      "n_edges": 4104,
+      "n_faces": 692
+    },
+    {
+      "assembly": "kraken",
+      "part_idx": 11,
+      "label": "engine",
+      "n_edges": 8994,
+      "n_faces": 1731
+    },
+    {
+      "assembly": "kraken",
+      "part_idx": 22,
+      "label": "engine",
+      "n_edges": 9001,
+      "n_faces": 1939
+    },
+    {
+      "assembly": "kraken",
+      "part_idx": 114,
+      "label": "gear",
+      "n_edges": 5794,
+      "n_faces": 988
+    },
+    {
+      "assembly": "kraken",
+      "part_idx": 115,
+      "label": "gear",
+      "n_edges": 4710,
+      "n_faces": 800
+    },
+    {
+      "assembly": "kraken",
+      "part_idx": 116,
+      "label": "gear",
+      "n_edges": 5794,
+      "n_faces": 988
+    },
+    {
+      "assembly": "kraken",
+      "part_idx": 158,
+      "label": "engine",
+      "n_edges": 8994,
+      "n_faces": 1731
+    },
+    {
+      "assembly": "reBot-DevArm",
+      "part_idx": 40,
+      "label": "engine",
+      "n_edges": 10236,
+      "n_faces": 1900
+    },
+    {
+      "assembly": "reBot-DevArm",
+      "part_idx": 41,
+      "label": "engine",
+      "n_edges": 6224,
+      "n_faces": 1165
+    },
+    {
+      "assembly": "reBot-DevArm",
+      "part_idx": 43,
+      "label": "engine",
+      "n_edges": 10828,
+      "n_faces": 2072
+    },
+    {
+      "assembly": "reBot-DevArm",
+      "part_idx": 44,
+      "label": "engine",
+      "n_edges": 10236,
+      "n_faces": 1900
+    },
+    {
+      "assembly": "reBot-DevArm",
+      "part_idx": 45,
+      "label": "engine",
+      "n_edges": 6224,
+      "n_faces": 1165
+    },
+    {
+      "assembly": "reBot-DevArm",
+      "part_idx": 46,
+      "label": "engine",
+      "n_edges": 6224,
+      "n_faces": 1165
+    },
+    {
+      "assembly": "reBot-DevArm",
+      "part_idx": 47,
+      "label": "engine",
+      "n_edges": 6224,
+      "n_faces": 1165
+    }
+  ],
+  "per_fold": {
+    "0": {
+      "seconds": 13.8,
+      "n_train": 2112,
+      "n_test_fed": 581,
+      "n_test_total": 581,
+      "train_families": 14,
+      "parameters": {}
+    },
+    "1": {
+      "seconds": 14.3,
+      "n_train": 2167,
+      "n_test_fed": 526,
+      "n_test_total": 526,
+      "train_families": 12,
+      "parameters": {}
+    },
+    "2": {
+      "seconds": 14.3,
+      "n_train": 2170,
+      "n_test_fed": 523,
+      "n_test_total": 523,
+      "train_families": 11,
+      "parameters": {}
+    },
+    "3": {
+      "seconds": 14.1,
+      "n_train": 2167,
+      "n_test_fed": 526,
+      "n_test_total": 526,
+      "train_families": 11,
+      "parameters": {}
+    },
+    "4": {
+      "seconds": 14.1,
+      "n_train": 2156,
+      "n_test_fed": 537,
+      "n_test_total": 537,
+      "train_families": 12,
+      "parameters": {}
+    }
+  },
+  "seconds_this_call": 117.7,
+  "seconds_training_all_folds": 70.6,
+  "device": "cuda",
+  "dgl": "brep2shape-shim",
+  "versions": {
+    "python": "3.13.15",
+    "torch": "2.11.0+cu128",
+    "dgl": "brep2shape-shim",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1",
+    "platform": "Linux-6.18.48+-x86_64-with-glibc2.39",
+    "cuda": "12.8",
+    "gpu": "Tesla T4"
+  }
+}

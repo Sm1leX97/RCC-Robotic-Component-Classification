@@ -1,0 +1,21 @@
+folder,solids,step_file,step_bytes,sha256,source,licence
+4-dof-robot-arm,428,Assembly.step,16911944,d35b90d3b8571094e608fb50bde897ecabd812426d066c15d653ff8e5bdb7cb9,https://grabcad.com/library/4-dof-robot-arm-full-package-1,GrabCAD (non-commercial)
+6-DOF-skinny,48,6-DOF-skinny_Assembly.step,11264283,5fb862f96b27a83ec3cdd69dacb50e5bc21f9f1d5a5b5f0b6202fd510c912853,https://grabcad.com/library/6-dof-buildable-robotic-arm-1,GrabCAD (non-commercial)
+6-axis-robot-V2,285,6-axis-robot-V2.step,18671989,01a0645290380d6744684ccbde7dddfecde0c9a4cfaa322247969409a0d948f6,https://github.com/liiamarl/6-axis-robot-V2,GPL v2
+6-axis-stepper,60,6-axis-stepper_Assembly.step,6299652,b8e5be0eac810c08223d2122a66743180fe6ce89b4b543a194430ba1dc34341f,https://grabcad.com/library/6-axis-stepper-robot-1 https://github.com/Chris-Annin/Annin-Robot-Project,GPL v3
+Arm_V2,37,Assem_robot_arm_V2.STEP,12778148,7d1d3b03e68baf3649f892ebfffc0a29226a04ce9614e60b7f9d0f8f0539fb42,https://grabcad.com/library/robotic-arm-arm-v2-1,GrabCAD (non-commercial)
+Arm_V2.5,37,Assem_robot_arm_V2-5.STEP,13143353,3ecc3a86d10c102e49d20558b4814e458c4c1ffd988d03cf7442f2a5fd6bd850,https://grabcad.com/library/robot-arm-arm-v2-5-1,GrabCAD (non-commercial)
+BetaBots-Robot-Arm-Project,662,RobotV4.step,33717315,ad3f6e6d6d04eeec94761359ba77cc100ab87bede1d58c78a27b513f15e4850f,https://github.com/4ndreas/BetaBots-Robot-Arm-Project,GNU General Public License Version 3
+Dummy-Robot,145,Dummy_X2_7EC488C5_X0_ v164.step,15135239,7cc8a4f079494baf91379d4944dae20af0292ff9c3b420921b7f739ea9cc1c17,https://github.com/peng-zhihui/Dummy-Robot,No licence (author states open source)
+ERA-Robotic,54,ERA_Assembly.STEP,19623347,617b48640dbf0fb8218c13bbf78178a6c05b56ce91f9fde087906f2f3028f237,https://cults3d.com/en/3d-model/gadget/era-robotic-arm,CC BY
+Self-driving_car,46,self-driving_Assembly.step,6752096,e9465d72571bca0f745fd9be4c6d094eee5e92be9ae50e66ccbee976e8c649ba,https://grabcad.com/library/self-driving-car-2,GrabCAD (non-commercial)
+Thor,360,Thor.step,53873308,9f5fb6408698608eb67b6a2cfb958cb373d57f5680f954ada0f8693ff16bfa1d,https://github.com/AngelLM/Thor,CC BY-SA 4.0
+controlled-stacking,56,controlled-stacking_Assembly.step,5901220,0256fed2af4b7d577f0a7ddd7ac4d2a61f45509aefe077ad0e6b71adbb049e0f,https://grabcad.com/library/solidworks-controlled-stacking-robot-arm-1 https://github.com/stevechungytc303-cloud/Solidworks-Controlled-Stacking-Robot,GrabCAD (non-commercial)
+kraken,383,krakenAssembly.step,57230388,769d7b32cb33d6a564229d1fec63d7de5bfce1a455c961aec9f668d7ec630920,https://grabcad.com/library/robot-arm-234,GrabCAD (non-commercial)
+reBot-DevArm,365,reBot_DevArm.step,240666453,fed66f0ffefa09ec32b51c4734ff2a088ea9fc91d09f6d2811b1e77e02d70c95,https://github.com/Seeed-Projects/reBot-DevArm,CC BY-NC-SA 4.0
+servo-mg90s,25,servo-mg90s.stp,5194074,0fd3599039414c8abf54e3e672b29eda6868219092fdb2f1e67f02d78a88c0ce,https://grabcad.com/library/mini-anthropomorphic-robot-analog-servo-mg90s-1,GrabCAD (non-commercial)
+servo-rcxaz-9g,17,servo-rcxaz-9g.stp,10145576,238337e69ea54fdf3303986bcbe4a80fb3e505c194c7e74b4a01079fa887b572,https://grabcad.com/library/mini-anthropomorphic-robot-servo-rcxaz-9g-or-mg90s-v2-1,GrabCAD (non-commercial)
+small-scara_STS3215,29,small-scara-STS3215_Assembly.step,4009903,75d195a6e36f9b4fa4d2dc7fda680ac5567556b4df0b6ba0454733fdb0a8fbd7,https://grabcad.com/library/small-scara-robot-sts3215-1,GrabCAD (non-commercial)
+small-scara_nema17,10,small-scara-nema17_Assembly.stp,709951,6dbb8ea395401ae1157e1b0f152ca430df7dfef342441cd8f5a5cfaf73625b4e,https://grabcad.com/library/small-scara-robot-nema17-23mm-1,GrabCAD (non-commercial)
+small-scara_rds312,31,small-scara-rds312_Assembly.step,2491698,fa5d88b3bef415230633b627ccda15156c5fc14cf2900eea056a9ae854af977b,https://grabcad.com/library/small-scara-robot-rds312-1s,GrabCAD (non-commercial)
+small-scara_robot,40,small-scara_Assembly.step,3889013,f38359227c8aeb4d4c0692ef8eb5bbc9a4f1aa83322a32562afc6c7eca7f2ec2,https://grabcad.com/library/small-scara-robot-1,GrabCAD (non-commercial)

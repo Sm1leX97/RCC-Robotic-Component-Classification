@@ -1,0 +1,52 @@
+{
+  "started_at": "2026-10-13T12:21:54",
+  "fold_seconds": {
+    "0": 2819.2,
+    "1": 2755.2,
+    "2": 2576.3,
+    "3": 2783.3,
+    "4": 2654.4
+  },
+  "total_seconds": 13588.4,
+  "input_datasets": [
+    {
+      "name": "datasets",
+      "path": "/kaggle/input/datasets"
+    }
+  ],
+  "source_sha256": {
+    "finetune_cv.py": "0deabcef67efc9c8a5d39f32531c7b5d6b42cfa605662a8bcb0c194856fca9da",
+    "process/run_artifacts.py": "69ec699cad64d31820d79587b39015ebfb78c839cca776467be557db3d04d7b3",
+    "process/verify_run.py": "a52adeb6334f59e3e57f8e5ba32f5336766f2bbb94075096c90887c0cba36a10",
+    "process/make_family_cv_splits.py": "97a02be3d5e5a621575895f846e17b9e803e15e7f9a48da4ad347eca4a6855ab",
+    "uvnet/models.py": "aaf50e2f4c6f47c97f328815c5b0082b4268e9a303ab481b98fdfe6a1ad173ac",
+    "uvnet/encoders.py": "14307292efd5a4db4d5f38a896eb81909a552c6e7219bd60452a1d6a671ffe56",
+    "datasets/robot.py": "90bbfbce9312c766596feb7405e23a428fd08fc01a025ffb3317883a42315104",
+    "datasets/base.py": "ed4cfcddd2a13f63d674aeb99d1f0d8e227cbc1d1e3cf05b5c8e88dab28b847c"
+  },
+  "pretrained_ckpt": null,
+  "pretrained_ckpt_sha256": null,
+  "python": "3.11.17",
+  "env": {
+    "UVNET_DISABLE_CUDNN": "0",
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
+    "DGLBACKEND": "pytorch",
+    "CUDA_VISIBLE_DEVICES": null
+  },
+  "libraries": {
+    "torch": "2.3.0+cu121",
+    "dgl": "2.3.0+cu121",
+    "pytorch_lightning": "2.6.6",
+    "torchmetrics": "1.9.0",
+    "sklearn": "1.9.1",
+    "numpy": "1.26.4"
+  },
+  "gpu": "Tesla T4",
+  "cuda": "12.1",
+  "cudnn": {
+    "enabled": true,
+    "benchmark": false,
+    "deterministic": false,
+    "version": 8902
+  }
+}

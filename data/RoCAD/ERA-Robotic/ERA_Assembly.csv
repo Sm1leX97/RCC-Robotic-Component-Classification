@@ -1,0 +1,55 @@
+part_name,label,comment
+Part0,engine,with shaft
+Part1,engine,with shaft
+Part2,undefined,"engine, gearbox"
+Part3,undefined,"engine, gearbox"
+Part4,gear,
+Part5,gear,
+Part6,engine,with shaft
+Part7,engine,with shaft
+Part8,undefined,"engine, gear"
+Part9,engine,with shaft
+Part10,undefined,
+Part11,gear,
+Part12,housing,
+Part13,link,with gear
+Part14,bearing,full bearing
+Part15,bearing,full bearing
+Part16,bearing,full bearing
+Part17,bearing,full bearing
+Part18,bearing,full bearing
+Part19,bearing,roller
+Part20,bearing,roller
+Part21,bearing,roller
+Part22,bearing,roller
+Part23,bearing,roller
+Part24,bearing,roller
+Part25,undefined,"roller, belt"
+Part26,undefined,"roller, belt"
+Part27,link,with gear
+Part28,gear,with flange
+Part29,gear,with flange
+Part30,link,
+Part31,link,with gear
+Part32,shaft,
+Part33,housing,
+Part34,gear,with flange
+Part35,link,
+Part36,undefined,
+Part37,undefined,"roller, belt"
+Part38,undefined,"roller, belt"
+Part39,gear,
+Part40,bearing,roller
+Part41,bearing,roller
+Part42,bearing,roller
+Part43,bearing,roller
+Part44,bearing,roller
+Part45,bearing,roller
+Part46,bearing,full bearing
+Part47,link,
+Part48,shaft,
+Part49,engine,
+Part50,housing,
+Part51,link,
+Part52,engine,with shaft
+Part53,link,

@@ -1,0 +1,67 @@
+{
+  "folds_test_assemblies": {
+    "0": [
+      "BetaBots-Robot-Arm-Project"
+    ],
+    "1": [
+      "4-dof-robot-arm",
+      "controlled-stacking",
+      "servo-mg90s",
+      "servo-rcxaz-9g"
+    ],
+    "2": [
+      "6-axis-robot-V2",
+      "Arm_V2",
+      "Arm_V2.5",
+      "ERA-Robotic",
+      "small-scara_STS3215",
+      "small-scara_nema17",
+      "small-scara_rds312",
+      "small-scara_robot"
+    ],
+    "3": [
+      "6-DOF-skinny",
+      "6-axis-stepper",
+      "Dummy-Robot_Arne",
+      "Thor"
+    ],
+    "4": [
+      "Self-driving_car",
+      "kraken",
+      "reBot-DevArm"
+    ]
+  },
+  "families": {
+    "Arm_V2": "Arm",
+    "Arm_V2.5": "Arm",
+    "small-scara_STS3215": "small-scara",
+    "small-scara_nema17": "small-scara",
+    "small-scara_rds312": "small-scara",
+    "small-scara_robot": "small-scara",
+    "servo-mg90s": "servo",
+    "servo-rcxaz-9g": "servo"
+  },
+  "family_of_each_assembly": {
+    "BetaBots-Robot-Arm-Project": "BetaBots-Robot-Arm-Project",
+    "4-dof-robot-arm": "4-dof-robot-arm",
+    "controlled-stacking": "controlled-stacking",
+    "servo-mg90s": "servo",
+    "servo-rcxaz-9g": "servo",
+    "6-axis-robot-V2": "6-axis-robot-V2",
+    "Arm_V2": "Arm",
+    "Arm_V2.5": "Arm",
+    "ERA-Robotic": "ERA-Robotic",
+    "small-scara_STS3215": "small-scara",
+    "small-scara_nema17": "small-scara",
+    "small-scara_rds312": "small-scara",
+    "small-scara_robot": "small-scara",
+    "6-DOF-skinny": "6-DOF-skinny",
+    "6-axis-stepper": "6-axis-stepper",
+    "Dummy-Robot_Arne": "Dummy-Robot_Arne",
+    "Thor": "Thor",
+    "Self-driving_car": "Self-driving_car",
+    "kraken": "kraken",
+    "reBot-DevArm": "reBot-DevArm"
+  },
+  "inner_validation": "none: fixed epoch budget, model of the last epoch"
+}

@@ -1,0 +1,18 @@
+part_name,label,comment
+Part0,link,base
+Part1,engine
+Part2,shaft
+Part3,shaft, washer
+Part4,link,moving seperately on base
+Part5,engine
+Part6,shaft
+Part7,engine
+Part8,shaft
+Part9,link
+Part10,shaft
+Part11,shaft
+Part12,engine
+Part13,shaft
+Part14,link
+Part15,shaft
+Part16,link

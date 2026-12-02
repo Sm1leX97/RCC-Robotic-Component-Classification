@@ -1,0 +1,47 @@
+part_name,label,comment
+Part0,housing,link
+Part1,link,
+Part2,gear,
+Part3,gear,
+Part4,link,
+Part5,link,
+Part6,link,
+Part7,housing,
+Part8,housing,
+Part9,housing,
+Part10,housing,
+Part11,housing,
+Part12,link,
+Part13,link,
+Part14,housing,
+Part15,housing,
+Part16,link,
+Part17,shaft,
+Part18,housing,
+Part19,housing,
+Part20,bearing,"bearing1, outer ring"
+Part21,bearing,"bearing1, inner ring"
+Part22,bearing,"bearing1, roller"
+Part23,bearing,"bearing1, cover"
+Part24,bearing,"bearing1, cover"
+Part25,bearing,"bearing1, roller"
+Part26,bearing,"bearing1, roller"
+Part27,bearing,"bearing1, roller"
+Part28,bearing,"bearing1, roller"
+Part29,bearing,"bearing1, roller"
+Part30,bearing,"bearing1, roller"
+Part31,bearing,"bearing1, roller"
+Part32,bearing,"bearing1, roller"
+Part33,bearing,"bearing1, roller"
+Part34,bearing,"bearing1, roller"
+Part35,bearing,"bearing1, roller"
+Part36,gear,
+Part37,gear,flange
+Part38,link,
+Part39,housing,
+Part40,housing,
+Part41,link,
+Part42,engine,
+Part43,shaft,engine shaft
+Part44,engine,
+Part45,engine,shaft

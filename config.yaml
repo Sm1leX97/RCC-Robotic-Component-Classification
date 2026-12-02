@@ -1,0 +1,32 @@
+# ── Paths ────────────────────────────────────────────────────────────────────
+assemblies_dir: "data/RoCAD"
+model_dir:      "output"
+
+# ── Data processing ──────────────────────────────────────────────────────────
+contact_threshold: 0.01       # mm – parts are touching if distance ≤ this
+# Contact graph on/off. false skips compute_distances (O(n²) BRepExtrema) and
+# classify_contacts entirely; param_graph.pt then carries no contact edges and
+# training must run with NO_CONTACT=1 (enforced). The contact graph is added separately by
+# scripts/preprocessing/add_contact_edges.py, so it is off by default.
+use_contacts: false
+n_grid: 10                    # B-Rep shape-index grid resolution
+
+# ── Evaluation mode ──────────────────────────────────────────────────────────
+# Evaluation mode (precedence): env CV_FOLDS>=2 → grouped k-fold CV (e.g.
+# CV_FOLDS=5 → 5-fold, cheaper than LOAO) → overrides loao_cv;
+# else loao_cv: true  → Leave-One-Assembly-Out (k = n_assemblies);
+# else loao_cv: false → single Train/Validation/Test split.
+loao_cv: true
+
+# ── Train / Validation / Test split (used when loao_cv: false) ────────────────
+# Whole assemblies stay together (no leakage). Fractions apply to the NUMBER OF
+# PARTS (assemblies vary a lot in size), filled greedily; reproducible via seed.
+val_frac:   0.15
+test_frac:  0.15
+split_seed: 84          # chosen so all 10 classes appear in train, val AND test
+# Optional explicit override (take precedence over the fractions if non-empty):
+val_assemblies:  []
+test_assemblies: []
+
+# ── Training ─────────────────────────────────────────────────────────────────
+epochs: 500

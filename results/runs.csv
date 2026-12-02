@@ -1,0 +1,18 @@
+paper_table,paper_row,run,run_dirs,seeds,bal_acc,macro_f1,params,model,hidden_dim,n_layers,heads,weight_decay,learning_rate,sched,dropout,label_smoothing,use_class_weights,use_focal,contact,head,part_skip,encoder,readout_min,features,note
+2,"Flat GNN, scratch",v2f_lr2e-3_do02,"results/paper/v2f_lr2e-3_do02_s{84,85,86}","84,85,86",0.632 ± 0.005,0.623 ± 0.011,67914,flat,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.0,False,False,none,mlp,none,,True,V2,
+2,"Flat GNN, scratch, contacts",v2f_c_fin,"results/paper/v2f_c_fin_s{84,85,86}","84,85,86",0.633 ± 0.009,0.624 ± 0.016,76682,flat,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.0,False,False,relation,mlp,none,,True,V2,
+2,"Modular GNN, pretrained",v2t_p2_ls,"results/paper/v2t_p2_ls_s{84,85,86}","84,85,86",0.656 ± 0.002,0.655 ± 0.006,72074,modular,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.1,False,False,none,mlp,none,lsfin,True,V2,
+2,"Modular GNN, pretrained, contacts",v2t_p2_c_cat_ls,"results/paper/v2t_p2_c_cat_ls_s{84,85,86}","84,85,86",0.663 ± 0.005,0.653 ± 0.002,84938,modular,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.1,False,False,concat,mlp,none,lsfin,True,V2,
+3,Flat,v2f_lr2e-3_do02,"results/paper/v2f_lr2e-3_do02_s{84,85,86}","84,85,86",0.632 ± 0.005,0.623 ± 0.011,,flat,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.0,False,False,none,mlp,none,,True,V2,
+3,"Flat, LS",v2f_lr2e-3_do02_ls,"results/paper/v2f_lr2e-3_do02_ls_s{84,85,86}","84,85,86",0.641 ± 0.001,0.635 ± 0.005,,flat,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.1,False,False,none,mlp,none,,True,V2,
+3,Modular,v2t_s_fin,"results/paper/v2t_s_fin_s{84,85,86}","84,85,86",0.641 ± 0.014,0.626 ± 0.013,,modular,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.0,False,False,none,mlp,none,,True,V2,
+3,"Modular, LS",v2t_ls,"results/paper/v2t_ls_s{84,85,86}","84,85,86",0.645 ± 0.016,0.633 ± 0.022,,modular,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.1,False,False,none,mlp,none,,True,V2,
+3,"Modular, pretrained",v2t_p2_base,"results/paper/v2t_p2_base_s{84,85,86}","84,85,86",0.648 ± 0.010,0.640 ± 0.016,,modular,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.0,False,False,none,mlp,none,lsfin,True,V2,
+3,"Modular, pretrained, LS",v2t_p2_ls,"results/paper/v2t_p2_ls_s{84,85,86}","84,85,86",0.656 ± 0.002,0.655 ± 0.006,,modular,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.1,False,False,none,mlp,none,lsfin,True,V2,
+3,"Flat, LS, contacts",v2f_c_finls,"results/paper/v2f_c_finls_s{84,85,86}","84,85,86",0.659 ± 0.021,0.652 ± 0.016,,flat,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.1,False,False,relation,mlp,none,,True,V2,
+3,"Flat, randomly rewired contacts",v2f_c_rw_fin,"results/paper/v2f_c_rw_fin_s{84,85,86}","84,85,86",0.631 ± 0.021,0.619 ± 0.006,,flat,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.0,False,False,"relation, rewired",mlp,none,,True,V2,
+3,"Modular, pretrained, LS, randomly rewired contacts",v2t_p2_c_cat_rw_ls,"results/paper/v2t_p2_c_cat_rw_ls_s{84,85,86}","84,85,86",0.638 ± 0.013,0.633 ± 0.013,,modular,64.0,1.0,2.0,0.0005,0.002,StepLR,0.2,0.1,False,False,"concat, rewired",mlp,none,lsfin,True,V2,
+2,"UV-Net, scratch",uvnet_scratch,results/baselines/uvnet/Scratch,1 seed (84),0.471,0.462,1.33 M,,,,,,,,,,,,,,,,,,"UV-Net: predictions_aggregated.csv, epoch 150"
+2,"UV-Net, pretrained",uvnet_tmcad,results/baselines/uvnet/TMCAD,1 seed (84),0.494,0.470,1.33 M,,,,,,,,,,,,,,,,,,"UV-Net: predictions_aggregated.csv, epoch 150"
+2,"Brep2Shape, fine-tuned",brep2shape_finetuning,results/baselines/brep2shape/full_finetuning,0,0.401,0.378,2.27 M,,,,,,,,,,,,,,,,,,
+2,"Brep2Shape, lin. probing",brep2shape_linearprobing,results/baselines/brep2shape/linear_probing,"0,1,2",0.344 ± 0.006,0.328 ± 0.008,2.27 M,,,,,,,,,,,,,,,,,,

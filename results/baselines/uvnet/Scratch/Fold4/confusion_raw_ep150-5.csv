@@ -1,0 +1,11 @@
+true\pred,screw,nut,gear,bearing,housing,engine,link,washer,shaft,undefined
+screw,148,0,0,0,0,0,5,0,127,18
+nut,0,0,0,0,0,0,0,0,0,28
+gear,3,1,20,1,2,2,2,0,1,4
+bearing,3,16,0,47,0,6,1,2,0,17
+housing,2,0,0,1,21,0,6,0,1,6
+engine,0,0,1,3,1,5,4,0,1,0
+link,1,0,0,0,13,0,7,0,2,3
+washer,0,0,0,0,0,0,2,6,0,2
+shaft,2,0,0,0,0,0,4,0,1,4
+undefined,1,0,0,9,14,1,12,1,5,15

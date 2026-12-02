@@ -1,0 +1,26 @@
+{
+  "class_names": [
+    "screw",
+    "nut",
+    "gear",
+    "bearing",
+    "housing",
+    "engine",
+    "link",
+    "washer",
+    "shaft",
+    "undefined"
+  ],
+  "index": {
+    "screw": 0,
+    "nut": 1,
+    "gear": 2,
+    "bearing": 3,
+    "housing": 4,
+    "engine": 5,
+    "link": 6,
+    "washer": 7,
+    "shaft": 8,
+    "undefined": 9
+  }
+}

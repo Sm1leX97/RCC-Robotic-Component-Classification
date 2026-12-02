@@ -1,0 +1,38 @@
+part_name,label,comment
+Part0,housing,
+Part1,link,with gear
+Part2,gear,with link
+Part3,gear,
+Part4,gear,
+Part5,engine,engine1
+Part6,undefined,"flange, bearing"
+Part7,shaft,
+Part8,undefined,"flange, bearing"
+Part9,undefined,"flange, bearing"
+Part10,shaft,
+Part11,undefined,"flange, bearing"
+Part12,engine,engine2
+Part13,engine,engine2
+Part14,engine,engine2
+Part15,undefined,"flange, bearing"
+Part16,undefined,"flange, bearing"
+Part17,screw,
+Part18,screw,
+Part19,screw,
+Part20,screw,
+Part21,engine,engine1
+Part22,engine,engine1
+Part23,undefined,"flange, bearing"
+Part24,undefined,"flange, bearing"
+Part25,screw,
+Part26,screw,
+Part27,screw,
+Part28,screw,
+Part29,link,
+Part30,link,
+Part31,link,
+Part32,link,
+Part33,link,
+Part34,link,
+Part35,engine,engine2
+Part36,engine,engine1
